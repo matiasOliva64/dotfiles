@@ -1,6 +1,7 @@
 [global]
 font = JetBrainsMono 10
 frame_width = 2
+follow = mouse
 corner_radius = 10
 width = 320
 height = 100
